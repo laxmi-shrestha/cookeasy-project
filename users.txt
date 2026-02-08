@@ -1,0 +1,4 @@
+
+laxmi|laxmi01001100@gmail.com|$2y$10$uh4mfzTem4SC73HyDK/CaOUU5ZGCxUnnmjEWFptuj/uXFIcrUel02|admin
+xyz|xyz@gmail.com|$2y$10$V/LRqXRO3fIJQ7QJJ2Aw0eJ4vtYp5LSH.Ac2gASvGK9peplXaHVR2|user
+admin|admin@gmail.com|$2y$10$UhtIg5idLMDK/rci87wxz.ihFGpAXRuyhgOuT47aZWAb/IylhAgze|admin

@@ -1,0 +1,23 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0754f84;
+  padding: 10px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.logo {
+  font-size: 50px;
+  font-weight: bold;
+;
+}
+
+
+
+.login-btn {
+  color: #ff7043;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
